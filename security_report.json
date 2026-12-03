@@ -1,0 +1,10 @@
+{
+    "target": "http://localhost:3000",
+    "timestamp": "2026-12-03T01:04:36.056664+00:00",
+    "status_code": null,
+    "https_enabled": false,
+    "security_headers": [],
+    "cookies": [],
+    "findings": [],
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+}
