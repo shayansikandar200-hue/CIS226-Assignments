@@ -1,0 +1,48 @@
+{
+    "results": [
+        {
+            "file": "review_me.py",
+            "status": "Analyzed",
+            "findings": [
+                {
+                    "line": 5,
+                    "issue": "Hardcoded credential",
+                    "recommendation": "Use environment variables."
+                },
+                {
+                    "line": 9,
+                    "issue": "Unsafe shell execution",
+                    "recommendation": "Use shell=False."
+                },
+                {
+                    "line": 11,
+                    "issue": "Disabled TLS verification",
+                    "recommendation": "Enable certificate verification."
+                },
+                {
+                    "line": 7,
+                    "issue": "Insecure hashing algorithm",
+                    "recommendation": "Use SHA-256 for integrity checks."
+                }
+            ]
+        },
+        {
+            "file": "safe_examples.py",
+            "status": "Analyzed",
+            "findings": []
+        },
+        {
+            "file": "syntax_error.py",
+            "status": "Syntax Error",
+            "findings": [],
+            "error": "invalid syntax (<unknown>, line 1)"
+        }
+    ],
+    "summary": {
+        "files_checked": 3,
+        "files_analyzed": 2,
+        "syntax_errors": 1,
+        "read_errors": 0,
+        "total_findings": 4
+    }
+}
