@@ -1,10 +1,58 @@
 {
     "target": "http://localhost:3000",
-    "timestamp": "2026-12-03T01:04:36.056664+00:00",
-    "status_code": null,
+    "timestamp": "2026-12-03T01:06:53.055372+00:00",
+    "status_code": 200,
     "https_enabled": false,
-    "security_headers": [],
+    "security_headers": [
+        {
+            "header": "Content-Security-Policy",
+            "status": "Missing",
+            "value": null,
+            "description": "Helps prevent cross-site scripting attacks."
+        },
+        {
+            "header": "Strict-Transport-Security",
+            "status": "Missing",
+            "value": null,
+            "description": "Enforces HTTPS connections."
+        },
+        {
+            "header": "X-Content-Type-Options",
+            "status": "Present",
+            "value": "nosniff",
+            "description": "Prevents MIME-type sniffing."
+        },
+        {
+            "header": "X-Frame-Options",
+            "status": "Present",
+            "value": "SAMEORIGIN",
+            "description": "Helps prevent clickjacking."
+        },
+        {
+            "header": "Referrer-Policy",
+            "status": "Missing",
+            "value": null,
+            "description": "Controls referrer information."
+        },
+        {
+            "header": "Permissions-Policy",
+            "status": "Present",
+            "value": "payment=(self)",
+            "description": "Restricts browser features."
+        }
+    ],
     "cookies": [],
-    "findings": [],
-    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    "findings": [
+        "Missing security header: Content-Security-Policy",
+        "Missing security header: Strict-Transport-Security",
+        "Missing security header: Referrer-Policy",
+        "Website is not using HTTPS."
+    ],
+    "summary": {
+        "headers_checked": 6,
+        "headers_present": 3,
+        "headers_missing": 3,
+        "cookies_checked": 0,
+        "total_findings": 4
+    }
 }
